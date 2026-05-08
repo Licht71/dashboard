@@ -1,6 +1,5 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import Header from './components/common/Header';
 import Sidebar from './components/common/Sidebar';
 import Dashboard from './pages/Dashboard';
 import Users from './pages/Users';
@@ -11,8 +10,6 @@ import './App.css';
 function App() {
   return (
     <Router>
-      <div className="app">
-        <Header />
         <div className="app-body">
           <Sidebar />
           <main className="main-content">
@@ -24,7 +21,6 @@ function App() {
             </Routes>
           </main>
         </div>
-      </div>
     </Router>
   );
 }
